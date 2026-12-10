@@ -41,7 +41,7 @@ npm run lint:fix
 npm run format
 
 # Type check
-npm run type-check
+npm run typecheck
 ```
 
 Pre-commit hooks will automatically run linting and formatting on staged files.
