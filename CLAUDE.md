@@ -15,12 +15,12 @@ npm start            # Run compiled server
 node dist/index.js login   # Interactive login (visible Chromium), stores the session
 node dist/index.js logout  # Remove the local session
 
-npm test             # All tests (unit, synthetic Chromium, protocol); needs `npm run build` first
+npm test             # All tests (unit, synthetic Chromium, protocol); builds and installs Chromium first
 npm run test:unit    # Unit tests only (no browser)
 npm run smoke        # Protocol smoke test against dist/ (no credentials, no network)
 npm run lint         # ESLint (src, tests, scripts)
 npm run format:check # Prettier
-npm run type-check   # tsc for src and tests
+npm run typecheck    # tsc for src and tests
 ```
 
 Browser tests need Chromium: `npx playwright install chromium`.
